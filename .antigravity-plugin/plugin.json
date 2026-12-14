@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "softochain",
+  "displayName": "SoftoChain",
+  "version": "1.0.0",
+  "description": "Manage SoftoChain Cloud VPS, shared hosting, SC Panel SSO, domains, invoices, tickets, and reseller infrastructure via Remote MCP.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "List my active servers, shared hosting accounts, and wallet balance",
+    "Launch an SC Panel SSO login link for my shared hosting account",
+    "Quote a Cloud VPS or shared hosting plan in BDT before ordering"
+  ],
+  "keywords": [
+    "softochain",
+    "cloud-vps",
+    "shared-hosting",
+    "sc-panel",
+    "domains",
+    "reseller",
+    "mcp"
+  ],
+  "license": "Apache-2.0",
+  "author": {
+    "name": "SoftoChain",
+    "url": "https://softochain.com"
+  },
+  "homepage": "https://softochain.com/client/ai-access",
+  "repository": "https://github.com/softochain/softochain-mcp"
+}

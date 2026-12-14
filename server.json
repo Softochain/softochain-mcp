@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.softochain/softochain",
+  "title": "SoftoChain",
+  "description": "Manage SoftoChain Cloud VPS, shared hosting, SC Panel SSO, domains, invoices, and support tickets.",
+  "version": "1.0.0",
+  "websiteUrl": "https://softochain.com/client/ai-access",
+  "repository": {
+    "url": "https://github.com/softochain/softochain-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://softochain.com/logos/softochain-mcp.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    },
+    {
+      "src": "https://softochain.com/logos/softochain-mcp.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://softochain.com/spa/mcp"
+    }
+  ]
+}

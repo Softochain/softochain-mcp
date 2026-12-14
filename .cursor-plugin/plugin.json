@@ -1,0 +1,25 @@
+{
+  "name": "softochain",
+  "displayName": "SoftoChain",
+  "version": "1.0.0",
+  "description": "Manage SoftoChain Cloud VPS, shared hosting, SC Panel SSO links, domains, invoices, and support tickets via Remote MCP.",
+  "author": {
+    "name": "SoftoChain",
+    "url": "https://softochain.com"
+  },
+  "homepage": "https://softochain.com/client/ai-access",
+  "repository": "https://github.com/softochain/softochain-mcp",
+  "license": "Apache-2.0",
+  "keywords": [
+    "softochain",
+    "cloud-vps",
+    "shared-hosting",
+    "sc-panel",
+    "domains",
+    "reseller",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

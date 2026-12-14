@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "softochain": {
+      "type": "http",
+      "url": "https://softochain.com/spa/mcp"
+    }
+  }
+}
